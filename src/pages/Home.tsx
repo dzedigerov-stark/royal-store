@@ -53,11 +53,14 @@ function Home({ cart, onAddToCart }: HomeProps) {
             Магазин современной одежды
           </p>
 
-          <button
+<button
+  type="button"
   onClick={() => {
-    document.getElementById('collection')?.scrollIntoView({
-      behavior: 'smooth'
-    })
+    const collection = document.getElementById('collection')
+
+    if (collection) {
+      collection.scrollIntoView({ behavior: 'smooth' })
+    }
   }}
   className="inline-block mt-8 bg-black text-white px-10 py-4 hover:bg-gray-800"
 >

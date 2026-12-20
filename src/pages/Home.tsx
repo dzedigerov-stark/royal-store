@@ -53,12 +53,17 @@ function Home({ cart, onAddToCart }: HomeProps) {
             Магазин современной одежды
           </p>
 
-          <a
-            href="#collection"
-            className="inline-block mt-8 bg-black text-white px-10 py-4 hover:bg-gray-800"
-          >
-            Смотреть коллекцию
-          </a>
+          <button
+  onClick={() => {
+    document.getElementById('collection')?.scrollIntoView({
+      behavior: 'smooth'
+    })
+  }}
+  className="inline-block mt-8 bg-black text-white px-10 py-4 hover:bg-gray-800"
+>
+  Смотреть коллекцию
+</button>
+
         </section>
 
         <section
